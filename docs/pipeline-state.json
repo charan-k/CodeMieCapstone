@@ -41,6 +41,15 @@
       "evidence": "docs/KAN-32/02-architecture.md",
       "timestamp": "2026-12-24T14:25:44Z",
       "nextAgent": "Design Review Assistant"
+    },
+    {
+      "stage": "architecture",
+      "decision": "approved",
+      "approver": "charan",
+      "rationale": "Architecture/design draft approved",
+      "evidence": "docs/KAN-32/02-architecture.md",
+      "timestamp": "2026-12-24T14:25:44Z",
+      "nextAgent": "Design Review Assistant"
     }
   ]
 }
