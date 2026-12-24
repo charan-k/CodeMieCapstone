@@ -1,14 +1,20 @@
 {
   "storyId": "KAN-32",
+  "scope": "Epic covering G-01, G-03, G-06, G-08, G-17",
+  "jiraKeys": {
+    "epic": "KAN-XX",
+    "stories": []
+  },
   "currentStage": "architecture",
+  "pullRequest": {
+    "url": "",
+    "number": null,
+    "head": "docs-gap-analysis",
+    "base": "master",
+    "githubConfirmed": false
+  },
   "stages": {
-    "requirements": {
-      "status": "approved",
-      "approval": "approved",
-      "approver": "charan",
-      "artifact": "docs/requirements/01-requirements.md",
-      "updated": "2026-12-24T17:00:00+05:30"
-    },
+    "requirements": { "status": "approved", "approval": "approved", "approver": "charan", "artifact": "docs/requirements/01-requirements.md", "updated": "2026-12-24T17:00:00+05:30" },
     "architecture": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/02-architecture.md", "updated": "" },
     "design-review": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/03-design-review.md", "updated": "" },
     "implementation-planner": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/04-impl-plan.md", "updated": "" },
@@ -22,7 +28,7 @@
       "stage": "requirements",
       "decision": "approved",
       "approver": "charan",
-      "rationale": "Acceptance criteria are testable and cover only G-01, G-03, G-06, G-08, G-17",
+      "rationale": "Acceptance criteria are testable and cover only the five approved gaps",
       "evidence": "docs/requirements/01-requirements.md",
       "timestamp": "2026-12-24T17:00:00+05:30",
       "nextAgent": "Architecture Assistant"
