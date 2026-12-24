@@ -2,10 +2,10 @@
   "storyId": "KAN-32",
   "scope": "Epic covering G-01, G-03, G-06, G-08, G-17",
   "jiraKeys": {
-    "epic": "KAN-XX",
-    "stories": []
+    "epic": "KAN-32",
+    "stories": ["KAN-33","KAN-34","KAN-35","KAN-36","KAN-37"]
   },
-  "currentStage": "architecture",
+  "currentStage": "design-review",
   "pullRequest": {
     "url": "",
     "number": null,
@@ -15,13 +15,13 @@
   },
   "stages": {
     "requirements": { "status": "approved", "approval": "approved", "approver": "charan", "artifact": "docs/requirements/01-requirements.md", "updated": "2026-12-24T17:00:00+05:30" },
-    "architecture": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/02-architecture.md", "updated": "" },
-    "design-review": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/03-design-review.md", "updated": "" },
-    "implementation-planner": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/04-impl-plan.md", "updated": "" },
-    "implementation": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/05-implementation-summary.md", "updated": "" },
-    "code-review": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/06-code-review.md", "updated": "" },
-    "verification": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/07-verification-report.md", "updated": "" },
-    "pr-creator": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-XX/08-pr-summary.md", "updated": "" }
+    "architecture": { "status": "approved", "approval": "approved", "approver": "charan", "artifact": "docs/KAN-32/02-architecture.md", "updated": "2026-12-24T14:25:44Z" },
+    "design-review": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/03-design-review.md", "updated": "" },
+    "implementation-planner": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/04-impl-plan.md", "updated": "" },
+    "implementation": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/05-implementation-summary.md", "updated": "" },
+    "code-review": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/06-code-review.md", "updated": "" },
+    "verification": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/07-verification-report.md", "updated": "" },
+    "pr-creator": { "status": "not-started", "approval": "pending", "approver": "", "artifact": "docs/KAN-32/08-pr-summary.md", "updated": "" }
   },
   "history": [
     {
@@ -32,6 +32,15 @@
       "evidence": "docs/requirements/01-requirements.md",
       "timestamp": "2026-12-24T17:00:00+05:30",
       "nextAgent": "Architecture Assistant"
+    },
+    {
+      "stage": "architecture",
+      "decision": "approved",
+      "approver": "charan",
+      "rationale": "Architecture approved",
+      "evidence": "docs/KAN-32/02-architecture.md",
+      "timestamp": "2026-12-24T14:25:44Z",
+      "nextAgent": "Design Review Assistant"
     }
   ]
 }
